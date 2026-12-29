@@ -1,0 +1,15 @@
+{
+  "name": "tsukimi-mart",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node qa/geometry.cjs && node qa/controls.cjs && node qa/sound.cjs",
+    "test:audio": "node qa/sound.cjs"
+  },
+  "dependencies": {
+    "three": "0.179.1",
+    "esbuild": "0.25.9",
+    "playwright-core": "1.55.0"
+  }
+}
